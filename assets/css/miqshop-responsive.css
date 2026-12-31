@@ -1,0 +1,715 @@
+/* MIQSHOP — compatibilidade móvel e Safari/iOS.
+   Carregar depois de miqshop.css e miqshop-refinements.css.
+   Não altera os temporizadores nem a animação das faixas de logótipos. */
+
+:root {
+  --page-gutter: 32px;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header-height, 164px) + env(safe-area-inset-top, 0px) + 12px);
+}
+
+body {
+  min-width: 0;
+}
+
+/* O padding fica dentro da largura existente, sem recorrer a 100vw.
+   Assim, a zona útil não fica sob o notch em landscape. */
+.wrap {
+  width: min(1240px, calc(100% - var(--page-gutter) * 2));
+  max-width: 100%;
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+.top-bar {
+  padding-top: calc(8px + env(safe-area-inset-top, 0px));
+}
+
+.site-chrome {
+  top: env(safe-area-inset-top, 0px);
+}
+
+.header-search,
+.header-actions,
+.nav-inner,
+.nav-links,
+.hero-layout > *,
+.hero-copy,
+.section-header > div,
+.procurement-panel > *,
+.field-row > *,
+.contact-grid > *,
+.dialog-header > div,
+.quote-item > * {
+  min-width: 0;
+}
+
+.action-btn,
+.search-form button,
+.menu-toggle,
+.filter-btn,
+.close-dialog,
+.quantity-controls button,
+.add-quote,
+.back-top {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.action-btn {
+  justify-content: center;
+}
+
+.search-form button {
+  flex-shrink: 0;
+}
+
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.close-dialog,
+.quantity-controls button {
+  width: 44px;
+  height: 44px;
+}
+
+/* Pan-y apenas na área dos slides: o tablist, que é irmão dos slides,
+   conserva o scroll horizontal nativo. Aplicar pan-y ao carrossel inteiro
+   impediria o gesto horizontal no tablist, mesmo com overflow-x: auto. */
+.hero-slide {
+  touch-action: pan-y;
+}
+
+.hero-visual {
+  padding: 16px;
+}
+
+.hero-visual img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  flex-shrink: 1;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Navegação pelos nomes, sem controlos visíveis de reprodução. */
+.hero-tabs {
+  bottom: 12px;
+  min-width: 0;
+  gap: 8px;
+}
+
+.hero-tabs > [role="tablist"] {
+  display: flex;
+  flex: 1 1 0%;
+  align-items: stretch;
+  gap: 4px;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px;
+  scroll-padding-inline: 4px;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+}
+
+.hero-tabs button {
+  flex: 0 0 auto;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 10px 8px;
+  font-size: 11px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.hero-tabs button[aria-selected="true"] {
+  color: var(--detail-red, #d32f2f);
+}
+
+.hero-tabs button[aria-selected="true"]::after {
+  background: var(--detail-red, #d32f2f);
+}
+
+.nav-inner,
+.hero-tabs > [role="tablist"],
+.header-actions {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.nav-inner::-webkit-scrollbar,
+.hero-tabs > [role="tablist"]::-webkit-scrollbar,
+.header-actions::-webkit-scrollbar {
+  height: 3px;
+}
+
+.nav-inner::-webkit-scrollbar-thumb,
+.hero-tabs > [role="tablist"]::-webkit-scrollbar-thumb,
+.header-actions::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: var(--border);
+}
+
+.motion-note {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* --visual-height pode receber visualViewport.height em px pelo módulo
+   principal. Sem JS: vh para browsers antigos, dvh quando suportado. */
+body.has-open-dialog {
+  overflow: hidden;
+}
+
+dialog {
+  max-height: calc(100vh - 32px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  max-height: calc(var(--visual-height, 100vh) - 32px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-gutter: stable;
+}
+
+@supports (height: 100dvh) {
+  dialog {
+    max-height: calc(var(--visual-height, 100dvh) - 32px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  }
+}
+
+.dialog-header {
+  gap: 12px;
+}
+
+.quote-item strong,
+.policy-content,
+.contact-grid p {
+  overflow-wrap: anywhere;
+}
+
+.floating-whatsapp {
+  right: calc(24px + env(safe-area-inset-right, 0px));
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.back-top {
+  right: calc(24px + env(safe-area-inset-right, 0px));
+  bottom: calc(87px + env(safe-area-inset-bottom, 0px));
+}
+
+.toast {
+  bottom: calc(25px + env(safe-area-inset-bottom, 0px));
+}
+
+.miq-footer .footer-bottom {
+  padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+}
+
+/* Safari não amplia campos com uma fonte de, pelo menos, 16px.
+   Inclui tablets de toque e ecrãs estreitos com rato/teclado. */
+@media (max-width: 800px), (any-pointer: coarse) {
+  dialog {
+    top: calc(var(--visual-offset, 0px) + 12px + env(safe-area-inset-top, 0px));
+    bottom: auto;
+    margin: 0 auto;
+  }
+
+  input,
+  select,
+  textarea,
+  .search-form input,
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 16px;
+  }
+
+  .button,
+  .google-button,
+  .remove-item,
+  .login-options label,
+  .login-options .link-button,
+  .login-bottom .link-button,
+  .miq-footer .footer-social .link-button {
+    min-height: 44px;
+  }
+
+  .remove-item {
+    min-width: 44px;
+    padding-block: 10px;
+    font-size: 12px;
+  }
+
+  .login-options label {
+    align-items: center;
+  }
+
+  .miq-footer .footer-social-icons a {
+    flex-basis: 44px;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --page-gutter: 22px;
+  }
+}
+
+@media (min-width: 801px) and (max-width: 1100px) {
+  .products-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .product-actions .button {
+    min-width: 0;
+    min-height: 44px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 800px) {
+  :root {
+    --page-gutter: 16px;
+  }
+
+  .top-bar {
+    padding-top: calc(5px + env(safe-area-inset-top, 0px));
+    padding-bottom: 5px;
+  }
+
+  .top-contacts {
+    flex-wrap: wrap;
+    gap: 2px 12px;
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  .top-contacts a {
+    overflow-wrap: anywhere;
+  }
+
+  .header-inner {
+    gap: 8px 10px;
+    padding-block: 8px;
+  }
+
+  .logo {
+    display: block;
+    width: 120px;
+    height: 44px;
+  }
+
+  .header-actions {
+    flex: 0 1 auto;
+    gap: 4px;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .header-actions .action-btn {
+    flex: 0 0 auto;
+    padding: 5px;
+  }
+
+  .header-search {
+    flex: 1 0 100%;
+    width: 100%;
+  }
+
+  .search-form {
+    padding: 3px;
+  }
+
+  .search-form input {
+    padding: 8px 10px;
+    min-height: 44px;
+  }
+
+  .search-suggestions {
+    max-height: 45vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .search-suggestions a {
+    min-height: 44px;
+    font-size: 13px;
+  }
+
+  .nav-inner {
+    min-height: 44px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scroll-padding-inline: 8px;
+  }
+
+  .nav-links {
+    flex: 0 0 auto;
+    gap: 22px;
+  }
+
+  .nav-links a {
+    padding-block: 10px;
+    font-size: 12px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .product-title {
+    font-size: 14px;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+
+  .product-category,
+  .product-description,
+  .quote-label {
+    font-size: 12px;
+  }
+
+  .product-category {
+    letter-spacing: .6px;
+  }
+
+  .product-description {
+    min-height: 59px;
+    line-height: 1.65;
+  }
+
+  .quote-label {
+    line-height: 1.5;
+  }
+
+  .product-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px;
+    gap: 6px;
+  }
+
+  .product-actions .button {
+    min-width: 0;
+    min-height: 44px;
+    padding: 8px 6px;
+    font-size: 12px;
+    line-height: 1.35;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .add-quote {
+    width: 44px;
+    font-size: 14px;
+  }
+
+  .section-header p,
+  .catalog-heading p,
+  .contact-grid p,
+  .contact-grid .text-link {
+    font-size: 13px;
+  }
+
+  .contact-grid h3 {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .miq-footer .footer-main p,
+  .miq-footer .footer-links,
+  .miq-footer .footer-contact address {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .miq-footer .footer-links {
+    gap: 4px;
+  }
+
+  .miq-footer .footer-links a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .miq-footer .footer-main h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .miq-footer .footer-bottom {
+    font-size: 12px;
+  }
+
+  .miq-footer .trust-mark figcaption,
+  .miq-footer .footer-address small {
+    font-size: 12px;
+  }
+
+  .floating-whatsapp {
+    right: calc(15px + env(safe-area-inset-right, 0px));
+    bottom: calc(15px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .back-top {
+    right: calc(18px + env(safe-area-inset-right, 0px));
+    bottom: calc(77px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .toast {
+    bottom: calc(83px + env(safe-area-inset-bottom, 0px));
+    font-size: 12px;
+  }
+}
+
+/* A partir de 600px os slides passam a uma coluna sem altura rígida.
+   Texto, fotografia e controlos ocupam espaço real, sem sobreposições. */
+@media (max-width: 600px) {
+  .hero-section {
+    padding-top: 16px;
+  }
+
+  .hero-slide {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+    padding: 24px 20px 8px;
+  }
+
+  .hero-copy {
+    width: 100%;
+  }
+
+  .hero-copy h1,
+  .hero-copy h2 {
+    max-width: 100%;
+    font-size: clamp(29px, 7.6vw, 42px);
+    line-height: 1.13;
+    letter-spacing: -1.2px;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-tag {
+    margin-bottom: 15px;
+    font-size: 10px;
+  }
+
+  .hero-copy p {
+    max-width: 100%;
+    margin-bottom: 18px;
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .hero-copy .hero-subtext {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .hero-visual {
+    flex: 0 0 auto;
+    width: 100%;
+    height: clamp(200px, 56vw, 230px);
+    padding: 20px;
+    margin-top: 12px;
+  }
+
+  .hero-tabs {
+    position: static;
+    width: auto;
+    margin: 0 12px 12px;
+    padding-top: 4px;
+  }
+
+  .hero-tabs > [role="tablist"] {
+    gap: 2px;
+  }
+
+  .section-header {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px 18px;
+  }
+
+  .section-header > div {
+    flex: 1 1 100%;
+  }
+
+  .section-header h2,
+  .catalog-heading h1 {
+    font-size: clamp(26px, 6.6vw, 32px);
+    line-height: 1.25;
+    letter-spacing: -.8px;
+    overflow-wrap: anywhere;
+  }
+
+  .section-header .text-link {
+    min-height: 44px;
+    margin-top: 0;
+    font-size: 12px;
+  }
+
+  .filter-btn {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+
+  .products-grid {
+    gap: 12px;
+  }
+
+  .product-info {
+    padding: 12px;
+  }
+
+  .product-image {
+    height: clamp(150px, 36vw, 205px);
+    padding: 14px;
+  }
+
+  .product-actions .button {
+    font-size: 11px;
+  }
+
+  .product-actions .button i {
+    display: none;
+  }
+
+  .field-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .field label,
+  .procurement-form > p,
+  .procurement-points,
+  .form-note {
+    font-size: 12px !important;
+  }
+
+  .procurement-copy h2 {
+    font-size: clamp(28px, 7vw, 35px);
+    line-height: 1.2;
+  }
+
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .catalog-status {
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 12px;
+  }
+
+  dialog {
+    /* Largura útil preservada também em landscape com notch. */
+    width: calc(100% - 24px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px));
+  }
+
+  .dialog-inner {
+    padding: 22px;
+  }
+
+  .dialog-header h2 {
+    font-size: 22px;
+    line-height: 1.25;
+  }
+
+  .dialog-header p,
+  .quote-item small,
+  .quote-footer p,
+  .login-info,
+  .dialog-message,
+  .policy-content {
+    font-size: 12px;
+  }
+
+  .quote-item {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .quote-item strong {
+    font-size: 14px;
+  }
+
+  .quantity-controls {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .login-options {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  :root {
+    --page-gutter: 14px;
+  }
+
+  .logo {
+    width: 112px;
+  }
+
+  .header-actions {
+    gap: 2px;
+  }
+
+  .products-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .product-image {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .product-actions .button {
+    font-size: 12px;
+  }
+
+  .product-actions .button i {
+    display: inline-block;
+  }
+
+  .benefits {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .logo-marquee .marquee-heading {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  .nav-inner,
+  .hero-tabs > [role="tablist"] {
+    scroll-behavior: auto;
+  }
+}

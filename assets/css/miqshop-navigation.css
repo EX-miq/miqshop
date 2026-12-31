@@ -1,0 +1,757 @@
+/* MIQSHOP — navegação adaptativa. Carregar depois das restantes folhas.
+   O JS gere .is-compact, .is-search-open e as duas alturas medidas.
+   Não animar dimensões: cabeçalho e espaçador mudam no mesmo frame.
+   As regras de display não usam !important, preservando [hidden]. */
+
+/* Faixa de contactos e área de marca/pesquisa/navegação no mesmo sticky. */
+.site-chrome {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  overflow: visible;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 2px 10px rgba(25, 25, 35, .04);
+  transition: background-color .16s ease, box-shadow .16s ease;
+}
+
+.site-chrome.is-compact {
+  box-shadow: 0 5px 20px rgba(25, 25, 35, .09);
+}
+
+.site-chrome + .header-spacer {
+  height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  pointer-events: none;
+  overflow-anchor: none;
+}
+
+.site-chrome.is-compact + .header-spacer {
+  height: calc(var(--header-expanded-height, 0px) - var(--header-height, 0px));
+}
+
+.site-chrome .top-bar {
+  padding: calc(4px + env(safe-area-inset-top, 0px)) 0 4px;
+  background-color: #c40000;
+  background-image: linear-gradient(105deg, #c40000, #d32f2f);
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.site-chrome .top-bar > .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 44px;
+}
+
+.site-chrome .top-contacts {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 20px;
+  width: auto;
+  min-width: 0;
+}
+
+.site-chrome .top-contacts > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 44px;
+  min-height: 44px;
+  color: #fff;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
+.site-chrome .top-contacts > a:first-child,
+.site-chrome .top-contacts > a[href*="wa.me/"] {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .1px;
+}
+
+.site-chrome .top-contacts > a:first-child i,
+.site-chrome .top-contacts > a[href*="wa.me/"] i {
+  color: #fff;
+  font-size: 23px;
+}
+
+.site-chrome .top-socials {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2px;
+  margin-left: auto;
+}
+
+.site-chrome .top-note {
+  margin-right: 12px;
+  color: #fff;
+  font-size: 11px;
+}
+
+.site-chrome .top-socials > a {
+  display: inline-flex;
+  flex: 0 0 44px;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 17px;
+  transition: background-color .16s ease;
+}
+
+.site-chrome .top-bar a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -3px;
+  border-radius: 7px;
+}
+
+.site-chrome.is-compact .top-bar {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: 0;
+}
+
+.site-chrome .header,
+.site-chrome > nav[aria-label="Navegação principal"] {
+  background: var(--surface);
+}
+
+.site-chrome .header {
+  border-bottom: 1px solid var(--border);
+}
+
+.site-chrome .header-inner {
+  display: grid;
+  grid-template-columns: 151px minmax(160px, 1fr) auto;
+  align-items: center;
+  gap: 28px;
+  min-height: 94px;
+  padding-block: 12px;
+}
+
+.site-chrome .logo-link {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  min-height: 44px;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.site-chrome .logo-link .logo {
+  display: block;
+  width: 151px;
+  max-width: 100%;
+  height: 62px;
+  object-fit: contain;
+}
+
+.site-chrome .header-search {
+  display: block;
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  max-width: 560px;
+}
+
+.site-chrome .header-search .search-form {
+  min-width: 0;
+  margin: 0;
+  border-color: var(--border);
+  background: var(--soft);
+}
+
+.site-chrome .header-search .search-form input {
+  min-width: 0;
+  min-height: 44px;
+}
+
+.site-chrome .header-search .search-form button {
+  flex: 0 0 44px;
+  width: 44px;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.site-chrome .header-search .search-suggestions {
+  max-height: min(420px, 50vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.site-chrome .header-search .search-suggestions a {
+  min-height: 44px;
+}
+
+.site-chrome .header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  min-width: 0;
+  margin-left: auto;
+  overflow: visible;
+}
+
+.site-chrome .header-actions .action-btn {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px;
+  border-radius: 9px;
+  color: var(--ink);
+  transition: color .16s ease, background-color .16s ease;
+}
+
+.site-chrome .mobile-menu-toggle,
+.site-chrome .header-actions .mobile-search-toggle {
+  display: none;
+}
+
+.site-chrome .nav-inner {
+  min-height: 51px;
+}
+
+.site-chrome .nav-links a {
+  min-width: 44px;
+  min-height: 44px;
+  justify-content: center;
+}
+
+.site-chrome.is-compact .header-inner {
+  grid-template-columns: 118px minmax(160px, 1fr) auto;
+  min-height: 66px;
+  padding-block: 8px;
+}
+
+.site-chrome.is-compact .logo-link .logo {
+  width: 118px;
+  height: 48px;
+}
+
+.site-chrome.is-compact .nav-inner {
+  min-height: 44px;
+}
+
+.site-chrome.is-compact .nav-links a {
+  padding-block: 10px;
+}
+
+/* Painel nativo: só [open] recebe display, mantendo o diálogo fechado oculto. */
+#mobileMenu.mobile-menu {
+  position: fixed;
+  top: var(--visual-offset, 0px);
+  right: auto;
+  bottom: auto;
+  left: 0;
+  width: min(390px, calc(100% - 24px));
+  max-width: calc(100% - 24px);
+  height: var(--visual-height, 100vh);
+  max-height: var(--visual-height, 100vh);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid var(--border);
+  border-radius: 0 16px 16px 0;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 12px 0 44px rgba(20, 20, 28, .14);
+  overflow: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-gutter: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+@supports (height: 100dvh) {
+  #mobileMenu.mobile-menu {
+    height: var(--visual-height, 100dvh);
+    max-height: var(--visual-height, 100dvh);
+  }
+}
+
+#mobileMenu.mobile-menu[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+#mobileMenu.mobile-menu::backdrop {
+  background: rgba(20, 20, 28, .38);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+#mobileMenu .mobile-menu-header {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: calc(24px + env(safe-area-inset-top, 0px)) 20px 20px;
+  padding-right: calc(20px + env(safe-area-inset-right, 0px));
+  padding-left: calc(20px + env(safe-area-inset-left, 0px));
+  border-bottom: 1px solid var(--border);
+}
+
+#mobileMenu .mobile-menu-title {
+  min-width: 0;
+}
+
+#mobileMenu .mobile-menu-title small {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--detail-red, #d32f2f);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+#mobileMenu .mobile-menu-title h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -.6px;
+}
+
+#mobileMenu button[data-menu-close] {
+  display: inline-flex;
+  flex: 0 0 44px;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--soft);
+  color: var(--ink);
+  font-size: 21px;
+  line-height: 1;
+}
+
+#mobileMenu .mobile-menu-body {
+  flex: 1 0 auto;
+  min-width: 0;
+  padding: 18px 20px 24px;
+  padding-right: calc(20px + env(safe-area-inset-right, 0px));
+  padding-left: calc(20px + env(safe-area-inset-left, 0px));
+}
+
+#mobileMenu .mobile-menu-links,
+#mobileMenu .mobile-menu-categories {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+#mobileMenu .mobile-menu-links > a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px 12px;
+  border-radius: 9px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+#mobileMenu .mobile-menu-links > a.active,
+#mobileMenu .mobile-menu-links > a[aria-current="page"] {
+  background: var(--soft);
+  color: var(--detail-red, #d32f2f);
+  box-shadow: inset 3px 0 0 var(--red, #c40000);
+}
+
+#mobileMenu .mobile-menu-body h3 {
+  margin: 26px 12px 12px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+#mobileMenu .mobile-menu-categories > a {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) 12px;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px;
+  border-radius: 9px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#mobileMenu .mobile-menu-categories > a > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#mobileMenu .mobile-menu-categories > a > i:first-child {
+  color: var(--detail-red, #d32f2f);
+  font-size: 17px;
+  text-align: center;
+}
+
+#mobileMenu .mobile-menu-categories > a > i:last-child {
+  color: var(--muted);
+  font-size: 10px;
+  text-align: right;
+}
+
+#mobileMenu .mobile-menu-categories > a.active,
+#mobileMenu .mobile-menu-categories > a[aria-current="page"] {
+  background: var(--soft);
+  color: var(--detail-red, #d32f2f);
+}
+
+#mobileMenu .mobile-menu-footer {
+  display: grid;
+  flex: 0 0 auto;
+  gap: 10px;
+  padding: 20px 20px calc(24px + env(safe-area-inset-bottom, 0px));
+  padding-right: calc(20px + env(safe-area-inset-right, 0px));
+  padding-left: calc(20px + env(safe-area-inset-left, 0px));
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+#mobileMenu .mobile-menu-footer > button[data-menu-theme],
+#mobileMenu .mobile-menu-footer > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-width: 44px;
+  min-height: 48px;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--soft);
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#mobileMenu .mobile-menu-footer > a[href*="wa.me/"] {
+  border-color: #168e4d;
+  background: #168e4d;
+  color: #fff;
+}
+
+#mobileMenu .mobile-menu-footer > a[href*="wa.me/"] i {
+  font-size: 21px;
+}
+
+#mobileMenu a:focus-visible,
+#mobileMenu button:focus-visible {
+  outline: 2px solid var(--detail-red, #d32f2f);
+  outline-offset: 2px;
+}
+
+#mobileMenu .mobile-menu-footer > a[href*="wa.me/"]:focus-visible {
+  outline-color: var(--ink);
+}
+
+/* O hover visual não fica retido após um toque em Safari/iOS. */
+@media (hover: hover) and (pointer: fine) {
+  .site-chrome .top-socials > a:hover {
+    background: rgba(255, 255, 255, .14);
+  }
+
+  .site-chrome .header-actions .action-btn:hover,
+  .site-chrome .mobile-menu-toggle:hover,
+  #mobileMenu button[data-menu-close]:hover,
+  #mobileMenu .mobile-menu-links > a:hover,
+  #mobileMenu .mobile-menu-categories > a:hover {
+    background: var(--soft);
+    color: var(--detail-red, #d32f2f);
+  }
+
+  #mobileMenu .mobile-menu-footer > button[data-menu-theme]:hover {
+    border-color: var(--detail-red, #d32f2f);
+  }
+
+  #mobileMenu .mobile-menu-footer > a[href*="wa.me/"]:hover {
+    border-color: #11743f;
+    background: #11743f;
+    color: #fff;
+  }
+}
+
+@media (min-width: 801px) and (max-width: 1100px) {
+  .site-chrome .header-inner,
+  .site-chrome.is-compact .header-inner {
+    column-gap: 18px;
+  }
+
+  .site-chrome .header-actions {
+    gap: 4px;
+  }
+
+  .site-chrome .top-note {
+    display: none;
+  }
+}
+
+@media (max-width: 800px) {
+  .site-chrome .top-bar {
+    padding-top: calc(2px + env(safe-area-inset-top, 0px));
+    padding-bottom: 2px;
+  }
+
+  .site-chrome.is-compact .top-bar {
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: 0;
+  }
+
+  .site-chrome .top-bar > .wrap {
+    gap: 6px;
+  }
+
+  .site-chrome .top-contacts {
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 0;
+    width: auto;
+  }
+
+  .site-chrome .top-contacts > a:first-child,
+  .site-chrome .top-contacts > a[href*="wa.me/"] {
+    gap: 7px;
+    font-size: 13px;
+    letter-spacing: 0;
+  }
+
+  .site-chrome .top-contacts > a[href^="mailto:"],
+  .site-chrome .top-note {
+    display: none;
+  }
+
+  .site-chrome .top-socials {
+    display: flex;
+    gap: 0;
+  }
+
+  /* A mesma grelha nos dois estados impede as regras antigas <=480/360
+     de reintroduzirem flex, um logótipo maior ou scroll nas acções. */
+  .site-chrome .header-inner,
+  .site-chrome.is-compact .header-inner {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px 6px;
+    min-height: 0;
+    padding-block: 8px;
+  }
+
+  .site-chrome.is-compact .header-inner {
+    padding-block: 4px;
+  }
+
+  .site-chrome .mobile-menu-toggle {
+    display: inline-flex;
+    grid-column: 1;
+    grid-row: 1;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 19px;
+  }
+
+  .site-chrome .mobile-menu-toggle[aria-expanded="true"] {
+    border-color: var(--detail-red, #d32f2f);
+    color: var(--detail-red, #d32f2f);
+  }
+
+  .site-chrome .logo-link {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: start;
+    min-width: 0;
+    min-height: 44px;
+  }
+
+  .site-chrome .logo-link .logo {
+    width: 100px;
+    height: 44px;
+  }
+
+  .site-chrome.is-compact .logo-link .logo {
+    width: 88px;
+    height: 40px;
+  }
+
+  .site-chrome .header-actions {
+    grid-column: 3;
+    grid-row: 1;
+    flex-wrap: nowrap;
+    gap: 4px;
+    max-width: none;
+    margin-left: 0;
+    overflow: visible;
+  }
+
+  .site-chrome .header-actions .action-btn {
+    position: relative;
+    flex: 0 0 44px;
+    gap: 0;
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+  }
+
+  .site-chrome .header-actions .action-btn i {
+    font-size: 18px;
+  }
+
+  .site-chrome .header-actions #darkModeToggle,
+  .site-chrome .header-actions .action-label {
+    display: none;
+  }
+
+  .site-chrome .header-actions .badge-count {
+    position: absolute;
+    top: 2px;
+    right: 0;
+    min-width: 18px;
+    width: auto;
+    height: 18px;
+    padding-inline: 4px;
+    border-radius: 10px;
+    font-size: 10px;
+    line-height: 18px;
+  }
+
+  .site-chrome .header-search {
+    display: block;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    order: initial;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+  }
+
+  .site-chrome .header-search .search-form {
+    padding: 3px;
+  }
+
+  .site-chrome .header-search .search-form input {
+    min-height: 44px;
+    padding: 8px 10px;
+    font-size: 16px;
+  }
+
+  .site-chrome .header-search .search-suggestions {
+    max-height: min(360px, 45vh);
+  }
+
+  .site-chrome .header-search .search-suggestions a {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+  }
+
+  .site-chrome.is-compact:not(.is-search-open) .header-search:not(:focus-within) {
+    display: none;
+  }
+
+  .site-chrome.is-compact .header-actions .mobile-search-toggle {
+    display: inline-flex;
+  }
+
+  .site-chrome .header-actions .mobile-search-toggle[aria-expanded="true"] {
+    background: var(--soft);
+    color: var(--detail-red, #d32f2f);
+  }
+
+  .site-chrome > nav[aria-label="Navegação principal"] {
+    display: none;
+  }
+
+  /* A lista original mantém o comportamento móvel existente; desktop intacto. */
+  .hero-layout > .category-sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .site-chrome .logo-link .logo,
+  .site-chrome.is-compact .logo-link .logo {
+    width: 80px;
+    height: 40px;
+  }
+
+  .site-chrome .header-actions {
+    gap: 2px;
+  }
+
+  .site-chrome .top-contacts > a:first-child,
+  .site-chrome .top-contacts > a[href*="wa.me/"] {
+    gap: 5px;
+    font-size: 12px;
+  }
+
+  .site-chrome .top-contacts > a:first-child i,
+  .site-chrome .top-contacts > a[href*="wa.me/"] i {
+    font-size: 21px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-chrome,
+  .site-chrome .top-socials > a,
+  .site-chrome .header-actions .action-btn {
+    transition: none;
+  }
+}

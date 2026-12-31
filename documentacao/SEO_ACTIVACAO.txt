@@ -1,0 +1,24 @@
+MIQSHOP — SEO PARA MOÇAMBIQUE
+Slogan: Sim, Pode Confiar!
+
+ESTA VERSÃO
+O design, a estrutura, os textos visíveis, os 178 produtos sem preços e as cotações por WhatsApp foram preservados. A actualização é técnica: títulos e descrições distintos, URL canónica, metadados de partilha, dados estruturados da loja, sitemap e robots.
+A origem usada é https://www.miqshop.com, confirmada em 28 de Dezembro de 2026: o domínio sem www redirecciona para www.
+Não foi publicada no domínio, nem submetida ao Google Search Console. Não há garantia de posição nº 1, de indexação ou de resultados enriquecidos.
+
+PARA ACTIVAR NO DOMÍNIO REAL
+1. Fazer cópia de segurança do site público e instalar os ficheiros deste pacote na raiz do alojamento existente. Manter index.html, produtos.html, robots.txt, sitemap.xml e assets/ com a estrutura de pastas. As cotações continuam a abrir o WhatsApp e não enviam mensagens automaticamente.
+2. Confirmar que https://www.miqshop.com/ e /produtos.html abrem, que /robots.txt e /sitemap.xml devolvem os documentos correctos e que as duas imagens em /assets/seo/ estão acessíveis. Confirmar que uma página inexistente devolve HTTP 404, e não a home com HTTP 200. Confirmar HTTPS e o redireccionamento existente de miqshop.com para www.miqshop.com. Se o domínio canónico mudar, actualizar as URLs do head, JSON-LD, sitemap e robots.
+3. No Google Search Console, adicionar/verificar a propriedade miqshop.com com a conta da empresa e o método indicado pelo Google. Não foi incluído um código de verificação inventado. Submeter https://www.miqshop.com/sitemap.xml e usar Inspecção de URL nas duas páginas, verificando a versão publicada e pedindo indexação quando a ferramenta permitir.
+4. Criar ou actualizar o Perfil de Empresa no Google e concluir a verificação legítima. Usar o nome real MIQSHOP, sem acrescentar palavras-chave ao nome; morada Rua Quionga n.º 20, Maputo, Moçambique; telefone +258 84 837 2764; WhatsApp +258 87 837 2764; email comercial@miqshop.com; website https://www.miqshop.com/. Confirmar as categorias e os horários reais antes de publicar. Não criar outra ficha se a empresa já tiver uma.
+5. Manter fotografias reais, responder às avaliações e pedir avaliações genuínas aos clientes, sem comprar ou inventar opiniões. Procurar referências e ligações legítimas de parceiros. Não foi executada nenhuma destas acções externas nesta tarefa.
+
+COMO AVALIAR
+No Search Console, acompanhar impressões, cliques, CTR, posição média e páginas indexadas com filtro de país Moçambique. Observar pesquisas relacionadas com computadores, laptops, electrónicos, Maputo e MIQSHOP. A posição média não é uma promessa de posição fixa: os resultados variam por pesquisa, local e concorrência. Avaliar a evolução ao longo das semanas após publicação; o Google pode demorar de horas a meses a reflectir alterações.
+O catálogo continua numa única página com 178 produtos legíveis no HTML inicial. Não foram criadas páginas fictícias por cidade, textos ocultos, avaliações ou ofertas com preço zero para tentar melhorar o ranking.
+
+FONTES OFICIAIS
+Google Search Central: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+SEO local: https://support.google.com/business/answer/7091?hl=pt
+Search Console: https://search.google.com/search-console
+Perfil de Empresa: https://business.google.com/

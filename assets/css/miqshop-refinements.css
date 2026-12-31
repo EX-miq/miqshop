@@ -1,0 +1,540 @@
+/* MIQSHOP: refinamentos das faixas de logótipos e do rodapé.
+   Carregar depois de miqshop.css. A lógica de pausa e de .is-static cabe ao JS. */
+
+/* Faixas de marcas, clientes e parceiros */
+.logo-marquee {
+  --logo-duration: 38s;
+  --logo-direction: normal;
+}
+
+.brand-strip.logo-marquee {
+  padding: 29px 0 26px;
+}
+
+.brand-strip.logo-marquee .wrap {
+  display: block;
+  overflow: visible;
+  gap: 0;
+  color: var(--ink);
+  font: inherit;
+  letter-spacing: normal;
+}
+
+.partners.logo-marquee {
+  --logo-duration: 65s;
+  --logo-direction: reverse;
+  padding: 24px 0 60px;
+}
+
+.logo-marquee .marquee-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+.logo-marquee .marquee-heading > div {
+  min-width: 0;
+}
+
+.logo-marquee .marquee-heading .eyebrow {
+  margin-bottom: 7px;
+  font-size: 10px;
+  letter-spacing: 1.7px;
+}
+
+.logo-marquee .marquee-title {
+  margin: 0;
+  color: var(--ink);
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: -.3px;
+}
+
+.logo-marquee .logo-viewport {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  padding: 10px 0;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 28px, #000 calc(100% - 28px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 28px, #000 calc(100% - 28px), transparent);
+  scroll-padding-inline: 16px;
+  touch-action: pan-x pan-y;
+}
+
+.logo-marquee .logo-viewport:focus-within {
+  border-color: var(--red);
+}
+
+.logo-marquee .logo-viewport:focus-visible {
+  border-color: var(--red);
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+  /* A máscara não deve apagar a borda de foco da própria viewport. */
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.logo-marquee .logo-track {
+  display: flex;
+  width: max-content;
+  max-width: none;
+  will-change: transform;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  animation: miq-logo-scroll var(--logo-duration) linear infinite var(--logo-direction);
+  animation-play-state: var(--logo-play-state, running);
+}
+
+.logo-marquee .logo-set {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 24px;
+  padding-right: 24px;
+}
+
+.logo-marquee .logo-item {
+  display: flex;
+  flex: 0 0 140px;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  min-width: 140px;
+  height: 76px;
+  padding: 12px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  /* Logótipos continuam sobre branco, independentemente do tema. */
+  background: #fff;
+  transition: transform .2s, border-color .2s, box-shadow .2s;
+}
+
+.logo-marquee .logo-item img {
+  display: block;
+  width: auto;
+  max-width: 105px;
+  height: 46px;
+  object-fit: contain;
+  filter: grayscale(1);
+  opacity: .66;
+  transition: filter .25s, opacity .25s;
+}
+
+.partners.logo-marquee .logo-item {
+  flex-basis: 158px;
+  width: 158px;
+  min-width: 158px;
+  height: 94px;
+}
+
+.partners.logo-marquee .logo-item img {
+  max-width: 130px;
+  height: 62px;
+  opacity: .72;
+}
+
+.logo-marquee[data-keyboard-focus="true"] .logo-item:focus,
+.logo-marquee .logo-item.is-touched {
+  border-color: #ead6d6;
+  box-shadow: 0 5px 14px rgba(36, 36, 44, .06);
+  transform: translateY(-3px);
+}
+
+.logo-marquee[data-keyboard-focus="true"] .logo-item:focus img,
+.logo-marquee .logo-item.is-touched img {
+  filter: grayscale(0);
+  opacity: 1;
+}
+
+.logo-marquee .logo-item:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+/* Pausas temporárias de exploração e suspensão da página. */
+.logo-marquee[data-paused="true"] .logo-track,
+.logo-marquee[data-touching="true"] .logo-track,
+.logo-marquee[data-keyboard-focus="true"] .logo-track,
+.logo-marquee[data-suspended="true"] .logo-track {
+  --logo-play-state: paused;
+  animation-play-state: paused;
+}
+
+.logo-marquee.is-static .logo-track {
+  animation: none;
+  transform: none;
+}
+
+.logo-marquee.is-static .logo-viewport {
+  overflow-x: auto;
+  -webkit-mask-image: none;
+  mask-image: none;
+  scrollbar-width: thin;
+  scrollbar-color: var(--red) var(--soft);
+}
+
+.logo-marquee.is-static .logo-set-clone {
+  display: none;
+}
+
+@keyframes miq-logo-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* Rodapé: a identidade escura existente permanece inalterada. */
+footer.miq-footer {
+  padding: 0 0 20px;
+  border-top: 2px solid var(--red);
+  background: radial-gradient(ellipse at 0 0, rgba(196, 0, 0, .12), transparent 60%), #24242c;
+  color: #d7d7df;
+}
+
+.miq-footer .footer-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: 34px;
+  padding: 36px 0 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, .1);
+}
+
+.miq-footer .footer-intro > div {
+  min-width: 0;
+}
+
+.miq-footer .footer-kicker {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--detail-red);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.miq-footer .footer-intro h2 {
+  max-width: 480px;
+  margin: 0;
+  color: #fff;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -.7px;
+  white-space: pre-line;
+}
+
+.miq-footer .footer-quote {
+  flex-shrink: 0;
+  max-width: 100%;
+  padding: 13px 20px;
+  color: #fff;
+  font-size: 12px;
+}
+
+.miq-footer .footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, .85fr);
+  gap: 38px;
+  padding-bottom: 33px;
+}
+
+.miq-footer .footer-main > div {
+  min-width: 0;
+}
+
+.miq-footer .footer-main > div:first-child {
+  /* Substitui também o span de grelha do rodapé antigo em mobile. */
+  grid-column: auto;
+}
+
+.miq-footer .footer-main .brand-word {
+  margin-bottom: 14px;
+  color: #fff;
+}
+
+.miq-footer .footer-main .brand-word span {
+  color: var(--detail-red);
+}
+
+.miq-footer .footer-main h3 {
+  margin: 2px 0 16px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.miq-footer .footer-main p {
+  margin-bottom: 16px;
+  color: #b9b9c4;
+  font-size: 11px;
+  line-height: 1.85;
+}
+
+.miq-footer .footer-brand > p {
+  max-width: 300px;
+}
+
+.miq-footer .trust-mark {
+  width: 100%;
+  max-width: 120px;
+  margin: 18px 0 0;
+}
+
+.miq-footer .trust-mark img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.miq-footer .trust-mark figcaption {
+  margin-top: 8px;
+  color: #b9b9c4;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.miq-footer .footer-links {
+  display: grid;
+  gap: 10px;
+  color: #d7d7df;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.miq-footer .footer-contact address {
+  display: grid;
+  gap: 10px;
+  color: #e2e2e9;
+  font-size: 12px;
+  font-style: normal;
+  line-height: 1.75;
+}
+
+.miq-footer .footer-contact address a {
+  min-width: 0;
+  color: inherit;
+}
+
+.miq-footer .footer-address {
+  overflow-wrap: anywhere;
+}
+
+.miq-footer .footer-contact .email {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.miq-footer .footer-links a:hover,
+.miq-footer .footer-contact address a:hover {
+  color: var(--detail-red);
+}
+
+.miq-footer .footer-social-icons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+}
+
+.miq-footer .footer-social-icons a {
+  display: inline-flex;
+  flex: 0 0 36px;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .04);
+  color: #fff;
+  font-size: 14px;
+  transition: background .18s, border-color .18s, transform .18s;
+}
+
+.miq-footer .footer-social-icons a:hover {
+  border-color: var(--red);
+  background: var(--red);
+  transform: translateY(-2px);
+}
+
+.miq-footer .footer-social .link-button {
+  display: inline-block;
+  margin-top: 16px;
+  color: #c9c9d3;
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.miq-footer .footer-social .link-button:hover {
+  color: #fff;
+}
+
+.miq-footer .footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding-top: 18px;
+  border-top: 1px solid #3a3a44;
+  color: #aeaebb;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.miq-footer .footer-bottom > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.miq-footer .footer-bottom a:hover {
+  color: #fff;
+}
+
+.miq-footer a:focus-visible,
+.miq-footer button:focus-visible {
+  outline: 2px solid var(--detail-red);
+  outline-offset: 4px;
+}
+
+@media (max-width: 800px) {
+  .brand-strip.logo-marquee {
+    padding: 22px 0;
+  }
+
+  .logo-marquee .marquee-heading {
+    gap: 16px;
+  }
+
+  .miq-footer .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+  }
+
+  .miq-footer .footer-bottom {
+    padding-bottom: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Nenhum logótipo é escondido ou reduzido: a faixa mantém todos os itens. */
+  .brand-strip.logo-marquee span:nth-child(n+6) {
+    display: initial;
+  }
+
+  .logo-marquee .marquee-heading {
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .logo-marquee .marquee-title {
+    font-size: 14px;
+  }
+
+  .logo-marquee .logo-viewport {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 16px), transparent);
+    mask-image: linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 16px), transparent);
+  }
+
+  .logo-marquee .logo-viewport:focus-visible,
+  .logo-marquee.is-static .logo-viewport {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .partners.logo-marquee {
+    padding-bottom: 38px;
+  }
+
+  .miq-footer .footer-intro {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    margin-bottom: 28px;
+    padding: 30px 0 26px;
+  }
+
+  .miq-footer .footer-main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    padding-bottom: 28px;
+  }
+
+  .miq-footer .footer-brand > p {
+    max-width: 100%;
+  }
+
+  .miq-footer .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding-bottom: 60px;
+  }
+}
+
+/* Contactos alinhados com o ícone, incluindo a nova morada. */
+.miq-footer .footer-contact address a {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  overflow-wrap: anywhere;
+}
+
+.miq-footer .footer-contact address i {
+  flex: 0 0 14px;
+  margin-top: 5px;
+  color: var(--detail-red);
+  text-align: center;
+}
+
+.miq-footer .footer-address small {
+  display: block;
+  margin-top: 4px;
+  color: #b9b9c4;
+  font-size: 10px;
+}
+
+/* Espaço de segurança para os controlos flutuantes no fim da página. */
+.miq-footer .footer-bottom {
+  padding-bottom: 64px;
+}
+
+/* Hover real apenas: o Safari táctil pode reter :hover depois de um toque. */
+@media (hover: hover) and (pointer: fine) {
+  .logo-marquee .logo-viewport:hover .logo-track {
+    --logo-play-state: paused;
+    animation-play-state: paused;
+  }
+
+  .logo-marquee .logo-item:hover {
+    border-color: #ead6d6;
+    box-shadow: 0 5px 14px rgba(36, 36, 44, .06);
+    transform: translateY(-3px);
+  }
+
+  .logo-marquee .logo-item:hover img {
+    filter: grayscale(0);
+    opacity: 1;
+  }
+}

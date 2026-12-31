@@ -1,0 +1,40 @@
+MIQSHOP — PACOTE COMPLETO E ORGANIZADO 2027
+Sim, Pode Confiar!
+
+COMEÇAR
+Extraia o ZIP completo. Para testar todas as interacções, sirva a pasta que contém index.html através de um servidor HTTP local, ou envie os ficheiros para o alojamento. Não abra só o HTML isolado e não mova imagens individualmente: as pastas fazem parte do site.
+Teste local, com Python instalado: python3 -m http.server 8080
+Depois abra http://localhost:8080 no navegador. Parar o servidor: Ctrl+C.
+As fontes, os ícones e todas as imagens são locais. Abrir directamente com file:// pode limitar os módulos JavaScript no navegador. WhatsApp, mapas e redes sociais necessitam de Internet.
+
+ORGANIZAÇÃO
+index.html                     Página inicial
+produtos.html                  Catálogo completo: 178 produtos, sem preços
+robots.txt e sitemap.xml       Ficheiros SEO para www.miqshop.com
+CNAME e .nojekyll              Suporte ao alojamento GitHub Pages já utilizado
+assets/css/                    Estilos separados, fontes e ícones
+assets/js/                     Funcionalidades JavaScript aprovadas
+assets/images/produtos/        Fotografias por categoria, com ID e nome de produto
+assets/images/marcas/          Os oito logótipos de marcas
+assets/images/parceiros/       Os 17 logótipos de clientes/parceiros
+assets/images/banners/         Os cinco destaques do carrossel
+assets/images/identidade/      Logótipo MIQSHOP e símbolo Sim, Pode Confiar!
+assets/seo/                    Imagens para favicon e partilhas sociais
+assets/fonts/                  Fontes DM Sans, Manrope e Font Awesome locais
+licenses/                      Licenças das fontes e ícones de terceiros
+ documentacao/                 Guias e inventários (não são páginas do site)
+
+VERIFICAR AS IMAGENS
+Há 178 produtos com fotografias correspondentes. São 172 ficheiros de fotografias de produtos distintos, pois alguns produtos já partilhavam a mesma imagem na versão aprovada. Nenhum produto nem imagem original foi retirado. A relação de cada produto com a sua imagem está em documentacao/catalogo-produtos.csv.
+O inventário documentacao/inventario-imagens.csv identifica todos os 206 ficheiros de imagem incluídos, com categoria, nome, caminho, tamanho e SHA-256. O manifesto de integridade geral está em documentacao/SHA256SUMS.txt.
+
+O QUE FOI PRESERVADO
+Design vermelho/branco, slogan, menu móvel, cabeçalho compacto, pesquisa e filtros, lista de cotação, formulário de encomendas personalizadas, modo escuro, carrossel e faixas de logótipos automáticas. A preferência Reduzir movimento continua a ser respeitada. Contactos, morada e SEO correspondem à última revisão guardada.
+
+PUBLICAR
+Faça primeiro cópia de segurança do alojamento actual. Envie index.html, produtos.html, robots.txt, sitemap.xml e toda a pasta assets para a raiz do site, mantendo os nomes e a organização. Em GitHub Pages, mantenha também CNAME e .nojekyll; não altere DNS apenas por extrair o pacote. Não é preciso Node.js, pnpm, Vite, base de dados ou compilação para alojar este pacote estático.
+Consulte documentacao/SEO_ACTIVACAO.txt para as etapas de Search Console e Perfil de Empresa. A submissão ao Google e a posição nº 1 não estão garantidas.
+
+LIMITES REAIS
+O modal Entrar é o formulário aprovado, mas continua sem serviço de autenticação ligado. A lista de cotação usa armazenamento local do navegador; não sincroniza contas entre aparelhos. Os pedidos abrem o WhatsApp com texto preparado e só são enviados após confirmação do utilizador no WhatsApp. O pacote não inclui pagamentos, backend ou dados privados.
+Esta entrega é um ficheiro para download. Não publica nem altera miqshop.com.

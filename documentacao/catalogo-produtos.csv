@@ -1,0 +1,179 @@
+﻿id,produto,categoria,descricao,imagem
+1000,HP 250 G10,Laptops,"Celeron Dual Core, 8GB RAM, 256GB SSD, Tela 15.6"", Windows 11",assets/images/produtos/laptops/1000-hp-250-g10.webp
+1001,HP 250 G10,Laptops,"Intel Core 5, 8GB RAM, 512GB SSD, Tela 15.6""",assets/images/produtos/laptops/1001-hp-250-g10.webp
+1002,HP 15-FD1134nia,Laptops,"Intel Core i3 14th Gen, 8GB RAM, 512GB SSD, Tela 15.6""",assets/images/produtos/laptops/1002-hp-15-fd1134nia.webp
+1003,Lenovo Ideapad Slim 3,Laptops,"Intel Core i7 13th Gen, 8GB RAM, 512GB SSD, Tela 15.6""",assets/images/produtos/laptops/1003-lenovo-ideapad-slim-3.webp
+1004,HP ELITEBOOK 640 G11,Laptops,"Intel Core Ultra 5 125U, 16GB RAM, 512GB SSD, Tela 14""",assets/images/produtos/laptops/1004-hp-elitebook-640-g11.webp
+1005,HP OmniBook 3 16-bv0005ni,Laptops,"Ryzen 5 40, 8GB RAM, 512GB SSD, Tela 16"" Touch, Radeon 610M Graphics",assets/images/produtos/laptops/1005-hp-omnibook-3-16-bv0005ni.webp
+1006,HP PROBOOK 4 G1iR 16,Laptops,"Core 5 120U, 16GB RAM, 512GB SSD, Tela 16"", Teclado PT",assets/images/produtos/laptops/1006-hp-probook-4-g1ir-16.webp
+1007,HP PROBOOK 4 G2iR AI 16,Laptops,"Core Ultra 7 255H, 16GB RAM, 1TB SSD, Tela 16"" 2K, RTX 3050 4GB, Teclado PT",assets/images/produtos/laptops/1007-hp-probook-4-g2ir-ai-16.webp
+1008,DELL 15 DC15250,Laptops,"Intel Core 5, 8GB RAM, 512GB SSD, Tela 15.6""",assets/images/produtos/laptops/1008-dell-15-dc15250.webp
+1009,DELL VOSTRO 5640,Laptops,"Core 5 12ou, 16GB RAM, 512GB SSD, Tela 16""",assets/images/produtos/laptops/1009-dell-vostro-5640.webp
+1010,DELL LATITUDE 9450 2-IN-1,Laptops,"Ultra 7 165U, 32GB RAM, 1TB SSD, Tela 15.6"" Touchscreen x360 HYBRID",assets/images/produtos/laptops/1010-dell-latitude-9450-2-in-1.webp
+1011,DELL INSPIRON 7430 2-IN-1,Laptops,"Intel Core i7-1355U, 16GB RAM DDR5, 1TB SSD, Tela 15.6"" Touchscreen x360",assets/images/produtos/laptops/1011-dell-inspiron-7430-2-in-1.webp
+1012,DELL PRO 16,Laptops,"Intel Core i5, 8GB RAM, 512GB SSD, Tela 16""",assets/images/produtos/laptops/1012-dell-pro-16.webp
+1013,DELL XPS 13 PLUS 9320,Laptops,"Intel Core i7-1360P, 16GB RAM DDR5, 512GB SSD, Tela 13.4""",assets/images/produtos/laptops/1013-dell-xps-13-plus-9320.webp
+1014,LENOVO IDEAPAD 3,Laptops,"Intel Core i3-1265U, 8GB RAM, 512B SSD, Tela 15.6""",assets/images/produtos/laptops/1014-lenovo-ideapad-3.webp
+1015,LENOVO IDEAPAD 1,Laptops,"Ryzen 5 7520u, 16GB RAM, 1TB SSD, Tela 15.6""",assets/images/produtos/laptops/1015-lenovo-ideapad-1.webp
+1016,LENOVO THINKPAD X1 GEN9,Laptops,"Ultra 7 165U, 32GB RAM, 512GB SSD, Tela 15.6"" Touchscreen X360 2-in-1",assets/images/produtos/laptops/1016-lenovo-thinkpad-x1-gen9.webp
+1017,LENOVO THINKPAD E14,Laptops,"Intel Core i5-1335U, 16GB RAM, 512GB SSD, Tela 14""",assets/images/produtos/laptops/1017-lenovo-thinkpad-e14.webp
+1018,LENOVO YOGA 9 14IMH9,Laptops,"Ultra 7 155H, 32GB RAM, 512GB SSD, Tela 14"" 2,8K Oled Touchscreen X360 2-in-1",assets/images/produtos/laptops/1018-lenovo-yoga-9-14imh9.webp
+1019,LENOVO THINKPAD P14s GEN5,Laptops,"Workstation Ultra 7, 32GB RAM, 512GB SSD, Nvidia RTX 500 Ada 4GB, Tela 14"" Touchscreen",assets/images/produtos/laptops/1019-lenovo-thinkpad-p14s-gen5.webp
+1020,LENOVO THINKBOOK 16-IML,Laptops,"Ultra 7 155H, 8GB RAM, 512GB SSD, Tela 16"" WUXGA FREEDOS",assets/images/produtos/laptops/1020-lenovo-thinkbook-16-iml.webp
+1021,ASUS VIVOBBOK E510,Laptops,"Intel Celeron N4020, 4GB RAM, 512GB SSD, Tela 14""",assets/images/produtos/laptops/1021-asus-vivobbok-e510.webp
+1022,ASUS TUF GAMING FA506NF,Laptops,"AMD Ryzen 5, 8GB RAM, 512GB SSD, RTX 2050 4GB, Tela 15.6""",assets/images/produtos/laptops/1022-asus-tuf-gaming-fa506nf.webp
+1023,ASUS ROG STRIX G18,Laptops,"Intel Core i9-13980HX, 32GB RAM, 1TB SSD, RTX 4070 8GB, Tela 15.6""",assets/images/produtos/laptops/1023-asus-rog-strix-g18.webp
+1024,ACER SPIN 5,Laptops,"Intel Core i7-1165G7, 16GB RAM, 1tB SSD, Tela 13.6"" Touchscreen X360",assets/images/produtos/laptops/1024-acer-spin-5.webp
+1025,ACER SWIFT GO 14,Laptops,"Intel Core i5-1335U, 16GB RAM, 512GB SSD, Tela 14""",assets/images/produtos/laptops/1025-acer-swift-go-14.webp
+1026,ACER ASPIRE LITE 14,Laptops,"Intel Core i5-1335U, 16GB RAM, 512GB SSD, Tela 14""",assets/images/produtos/laptops/1026-acer-aspire-lite-14.webp
+1027,HP Omen Gaming,Laptops,"Intel Core i9, 32GB RAM, 2TB SSD, 16"" FHD, RTX 4070 8GB, Windows 11",assets/images/produtos/laptops/1027-hp-omen-gaming.webp
+1028,HP OmniBook Ultra,Laptops,"Intel Core Ultra 7 x360 Touch, 32GB RAM, 2TB SSD, 14” OLED 3K + Pen, Windows 11",assets/images/produtos/laptops/1028-hp-omnibook-ultra.webp
+1029,Dell Precision 7680,Laptops,"Intel Core i9, 32GB RAM, 1TB SSD, RTX 4070, Tela 15.6"" OLED",assets/images/produtos/laptops/1029-dell-precision-7680.webp
+1030,Lenovo X1 Carbon Gen 12,Laptops,"Intel Core Ultra 7, 16GB RAM, 512GB SSD, 14"" 2K, Windows 11 Pro",assets/images/produtos/laptops/1030-lenovo-x1-carbon-gen-12.webp
+1031,HP Envy FE1073,Laptops,"Intel Core Ultra 7 x360 Touch, 32GB RAM, 1TB SSD, 15.6” FHD, Windows 11",assets/images/produtos/laptops/1031-hp-envy-fe1073.webp
+1032,ASUS TUF Gaming F15,Laptops,"Intel Core i9, 32GB RAM, 1TB SSD, RTX 4090, Tela 15.6"" 144Hz",assets/images/produtos/laptops/1032-asus-tuf-gaming-f15.webp
+1033,HP Spectre EU0097,Laptops,"Intel Core Ultra 7 x360 Touch, 16GB RAM, 1TB SSD, 14” 3K + Pen, Windows 11",assets/images/produtos/laptops/1033-hp-spectre-eu0097.webp
+1034,Lenovo ThinkBook 16 G8,Laptops,"Intel Core Ultra 5, 16GB RAM, 512GB SSD, 16” FHD, Windows 11Pro",assets/images/produtos/laptops/1034-lenovo-thinkbook-16-g8.webp
+1035,Lenovo ThinkPad E14 G7,Laptops,"Intel Core Ultra 5, 16GB RAM, 512GB SSD, 14” FHD, Windows 11Pro",assets/images/produtos/laptops/1035-lenovo-thinkpad-e14-g7.webp
+1036,Dell Latitude 5450,Laptops,"Intel Core Ultra 5 - LTE, 16GB RAM, 1TB SSD, 14” FHD, Windows 11Pro",assets/images/produtos/laptops/1036-dell-latitude-5450.webp
+1037,HP Zbook Firefly 14 G11,Laptops,"Intel Core Ultra 7, 32GB RAM, 1TB SSD, A500 4GB, Tela 14"" Touch, Win11",assets/images/produtos/laptops/1037-hp-zbook-firefly-14-g11.webp
+1038,HP 255 G10,Laptops,"Ryzen 5 7350U, 16GB RAM, 512GB SSD, Tela 15.6""",assets/images/produtos/laptops/1038-hp-255-g10.webp
+1039,HP PROBOOK 440 G11,Laptops,"Intel Core Ultra 5, 16GB RAM, 512GB SSD, Tela 14""",assets/images/produtos/laptops/1007-hp-probook-4-g2ir-ai-16.webp
+1040,ALL-IN-ONE HP 24-DF1033,Desktops,"Intel Core i5-1135G7, 8GB RAM, 256GB SSD, Tela 23.8"" Full HD touchscreen, Webcam HD. Design elegante e funcional.",assets/images/produtos/desktops/1040-all-in-one-hp-24-df1033.webp
+1041,ALL-IN-ONE HP 24CB1288,Desktops,"Intel Core i3 12Th Gen, 8GB RAM, 512SSD, Monitor 24"" Polegadas",assets/images/produtos/desktops/1041-all-in-one-hp-24cb1288.webp
+1042,DESKTOP COMPLETO DELL OPTIPLEX 7090,Desktops,"Intel Core i7-11700, 16GB RAM DDR4, 512GB SSD, Monitor 23.8"", Teclado & Mouse",assets/images/produtos/desktops/1042-desktop-completo-dell-optiplex-7090.webp
+1043,HP 290 G9,Desktops,"Intel Core i5-12500, 8GB RAM, 512GB SSD, Win11",assets/images/produtos/desktops/1043-hp-290-g9.webp
+1044,HP PRODESK 400 G9,Desktops,"Intel Core i7-13700, 8GB RAM, 512GB SSD, Fre DOS",assets/images/produtos/desktops/1044-hp-prodesk-400-g9.webp
+1045,ALL-IN-ONE HP 24CR0307NH,Desktops,"Intel Core i5 13th Gen, 8GB RAM, 512GB SSD, Tela 24"" Polegadas",assets/images/produtos/desktops/1045-all-in-one-hp-24cr0307nh.webp
+1046,DELL OPTIPLEX 7090,Desktops,"Intel Core i5-11500, 8GB RAM, 256gB SSD, Win11",assets/images/produtos/desktops/1046-dell-optiplex-7090.webp
+1047,Dell PowerEdge R250,Desktops,"Servidor Rack, Intel Xeon E-2300, 16GB RAM, 2TB HDD e iDRAC9 para gestão remota.",assets/images/produtos/desktops/1047-dell-poweredge-r250.webp
+1048,Lenovo ThinkCentre 50T Gen3,Desktops,"Intel Core i5-12400, 8GB DDR4, 512GB SSD, ideal para empresas ou usuários domésticos.",assets/images/produtos/desktops/1048-lenovo-thinkcentre-50t-gen3.webp
+1049,Dell PowerEdge T160,Desktops,"Servidor Tower, Intel Xeon E-2300, 16GB RAM, 480GB SSD com 300W.",assets/images/produtos/desktops/1049-dell-poweredge-t160.webp
+1050,DESKTOP COMPLETO HP 290 G9,Desktops,"Intel Core i5-12500, 8GB RAM, 512GB SSD, Tela 23.8"", Teclado & Mouse",assets/images/produtos/desktops/1050-desktop-completo-hp-290-g9.webp
+1051,PC Gamer MSI Destiny Black,Desktops,"Intel Core i7-14700F, 32GB DDR5, 1TB SSD e GPU dedicada de 12GB GeForce RTX 5070 .",assets/images/produtos/desktops/1051-pc-gamer-msi-destiny-black.webp
+1052,HP Deskjet 2320,Impressoras,"Imprima, digitalize e copie documentos do dia a dia com o multifuncional mais acessível da HP. Impressão, digitalização confiáveis e configuração simples para o dia a dia com excelente custo-benefício.",assets/images/produtos/impressoras/1052-hp-deskjet-2320.webp
+1053,HP OfficeJet Pro 9730,Impressoras,"Impressora multifuncional com funções de impressão, cópia e digitalização. Oferece velocidade de impressão de até 22 ppm em preto e 18 ppm em cores, com resolução de até 1200 x 1200 dpi. Conta com conectividade Wi-Fi, Ethernet e USB, além de impressão sem margens até A3.",assets/images/produtos/impressoras/1053-hp-officejet-pro-9730.webp
+1054,HP Smart Tank 581 Wireless All-in-One,Impressoras,"Impressora sem fio, Ideal para impressão em casa ou no escritório doméstico. Imprime até 18.000 páginas em preto e branco ou 8.000 páginas coloridas, Experiência de reabastecimento sem derramamento com Impressão constante de alta qualidade.",assets/images/produtos/impressoras/1054-hp-smart-tank-581-wireless-all-in-one.webp
+1055,HP DeskJet 2710,Impressoras,"oferece uma impressionante velocidade máxima de impressão de até 20 páginas por minuto (ppm) para impressões em preto e branco e até 16 ppm para páginas coloridas. Além disso, com uma resolução de impressão de até 4800 x 1200 dpi, tamanhos de papel até A4.",assets/images/produtos/impressoras/1055-hp-deskjet-2710.webp
+1056,HP LASERJET PRO M404DN,Impressoras,"Impressora laser monocromática, 38 ppm, Duplex automático, Rede Ethernet, Bandeja 250 folhas. Ideal para escritórios.",assets/images/produtos/impressoras/1056-hp-laserjet-pro-m404dn.webp
+1057,HP COLOR LASERJET MFP M4303FDW,Impressoras,"Multifuncional tanque de tinta, WiFi, Duplex automático, ADF, Impressão móvel. Produtividade e economia.",assets/images/produtos/impressoras/1057-hp-color-laserjet-mfp-m4303fdw.webp
+1058,HP OfficeJet 202 Mobile Printer,Impressoras,"Impressão portátil e fácil onde você precisar. Imprima sem fio a partir do seu laptop ou dispositivos móveis, com ou sem roteador. Comece a imprimir em minutos. Esta impressora resistente e compacta.",assets/images/produtos/impressoras/1058-hp-officejet-202-mobile-printer.webp
+1059,EVOLIS PRIMACY,Impressoras,"A Evolis Primacy é uma impressora de cartões plásticos de alto desempenho, ideal para grandes volumes com qualidade profissional. Perfeita para ambientes que exigem eficiência e segurança na emissão de cartões.",assets/images/produtos/impressoras/1059-evolis-primacy.webp
+1060,EVOLIS PRIMACY 2,Impressoras,"A Primacy 2 é uma impressora de cartões direta por sublimação térmica com tecnologia rewrite (regravável), feita para imprimir cartões de alta qualidade com velocidade e segurança.",assets/images/produtos/impressoras/1060-evolis-primacy-2.webp
+1061,EVOLIS ISSENGO,Impressoras,"A Evolis Issengo é uma impressora compacta e segura, ideal para emissão instantânea de cartões PVC, cartões de crédito e débito em bancos e quiosques.",assets/images/produtos/impressoras/1061-evolis-issengo.webp
+1062,EVOLIS AVANSIA,Impressoras,"Impressora de cartões por retransferência ideal para aplicações que exigem alta qualidade de impressão, segurança e durabilidade. Com resolução de 600 dpi, imprime borda a borda em cartões PVC, PET, policarbonato e outros.",assets/images/produtos/impressoras/1062-evolis-avansia.webp
+1063,CANON PIXMA G3010,Impressoras,"Multifuncional tanque de tinta, WiFi, Impressão, cópia e scanner, Baixo custo por página. Economia e qualidade.",assets/images/produtos/impressoras/1063-canon-pixma-g3010.webp
+1064,EPSON ECOTANK L3250,Impressoras,"Sistema de tanque de tinta, WiFi Direct, Impressão móvel, Scanner e copiadora. Sustentabilidade e eficiência.",assets/images/produtos/impressoras/1064-epson-ecotank-l3250.webp
+1065,Canon Pixma TS3640,Impressoras,"Design compacto, moderno e excelente relação custo-benefício, você pode imprimir, digitalizar e copiar sem esforço. Compatibilidade com smartphones e impressão precisa de textos e fotos.",assets/images/produtos/impressoras/1065-canon-pixma-ts3640.webp
+1066,Canon Pixma TR4645,Impressoras,"Parceira confiável para escritórios, facilitando a impressão e digitalização, 4 em 1 que Imprime, copia, digitaliza e envia fax. Velocidade de impressão 8,8 ipm em preto e branco / 4,4 ipm em cores.",assets/images/produtos/impressoras/1066-canon-pixma-tr4645.webp
+1067,Canon Pixma G3410,Impressoras,"Impressão, cópia e digitalização, Velocidade de impressão até 8,8 ipm em preto e branco e 5 ipm em cores, Resolução de impressão: Até 4800 x 1200 dpi, Impressão frente e verso.",assets/images/produtos/impressoras/1067-canon-pixma-g3410.webp
+1068,Epson EcoTank L18050,Impressoras,"Impressora fotográfica acessível e confiável ideal para gráficos, entusiastas de fotografia e vendedores de fotos que buscam fotos coloridas vibrantes e de alta qualidade, com a conveniência da conectividade Wi-Fi para impressões a partir de dispositivos móveis com o aplicativo Epson Smart Panel.",assets/images/produtos/impressoras/1068-epson-ecotank-l18050.webp
+1069,Epson EcoTank 3256,Impressoras,"Impressora multifuncional (impressão, digitalização e cópia) perfeita com Wi-Fi Direct para quem busca impressões de alta qualidade a um custo por página incrivelmente baixo. Com uma bandeja de papel traseira para 100 folhas, impressão de fotos sem bordas e velocidades de impressão de até 10 páginas por minuto.",assets/images/produtos/impressoras/1069-epson-ecotank-3256.webp
+1070,Epson EcoTank 3251,Impressoras,"Impressora multifuncional (imprime, digitaliza e copia), com Wi-Fi Direct e um exclusivo painel de controle azul, é ideal para quem busca impressões de alta qualidade a um custo por página incrivelmente baixo. Com uma bandeja traseira para 100 folhas, impressão de fotos sem bordas (até 10 x 15 cm).",assets/images/produtos/impressoras/1070-epson-ecotank-3251.webp
+1071,Epson EcoTank 3250,Impressoras,"Baixo custo de impressão até 4.500 páginas em preto ou 7.500 páginas coloridas1 com um kit de garrafas de tinta de reposição. Mais praticidade com tanques de abastecimento frontais que permitem o fácil acesso e visualização dos níveis de tinta. Maior mobilidade e Conectividade avançada com cabo USB, Wi-Fi e Wi-Fi Direct.",assets/images/produtos/impressoras/1071-epson-ecotank-3250.webp
+1072,Samsung Galaxy A56,Smartphones,"128GB, 8GB RAM, Câmera 50MP, Tela 6.4""",assets/images/produtos/smartphones/1072-samsung-galaxy-a56.webp
+1073,iPhone 15 Pro Max,Smartphones,"256GB, Chip A17 Pro, Câmera 48MP, Titânio",assets/images/produtos/smartphones/1073-iphone-15-pro-max.webp
+1074,Xiaomi Mi 15 Ultra,Smartphones,"512GB, Snapdragon 8 Gen 3, Câmera Leica",assets/images/produtos/smartphones/1074-xiaomi-mi-15-ultra.webp
+1075,Samsung Galaxy S25 Ultra,Smartphones,"512GB, 12GB RAM, Câmera 200MP, Tela 6.8"" AMOLED",assets/images/produtos/smartphones/1075-samsung-galaxy-s25-ultra.webp
+1076,iPhone 17 Pro,Smartphones,"256GB, Chip A19 Pro, Câmera 48MP, Titânio",assets/images/produtos/smartphones/1076-iphone-17-pro.webp
+1077,Google Pixel 8 Pro,Smartphones,"256GB, Tensor G3, Câmera 50MP, Tela 6.7"" OLED",assets/images/produtos/smartphones/1077-google-pixel-8-pro.webp
+1078,OnePlus 12,Smartphones,"256GB, Snapdragon 8 Gen 3, Câmera 50MP, Tela 6.7""",assets/images/produtos/smartphones/1078-oneplus-12.webp
+1079,Samsung Galaxy Z Fold 7,Smartphones,"512GB, Snapdragon 8 Gen 3, Tela 7.6"" dobrável",assets/images/produtos/smartphones/1079-samsung-galaxy-z-fold-7.webp
+1080,Samsung Galaxy Z Flip 6,Smartphones,"256GB, Snapdragon 8 Gen 3, Tela 6.7"" dobrável",assets/images/produtos/smartphones/1080-samsung-galaxy-z-flip-6.webp
+1081,iPhone 14 Pro Max,Smartphones,"256GB Rom, 6GB Ram, Single Sim, Silver",assets/images/produtos/smartphones/1081-iphone-14-pro-max.webp
+1082,iPhone 13,Smartphones,"Chip A15 Bionic, tela Retina XDR de 15cm (6.1 polegadas)",assets/images/produtos/smartphones/1082-iphone-13.webp
+1083,iPhone 12 Pro Max,Smartphones,"256GB, Snapdragon 8 Gen 3, Câmera 50MP, Tela 6.7""",assets/images/produtos/smartphones/1083-iphone-12-pro-max.webp
+1084,iPhone 16 Pro Max,Smartphones,"256GB, Chip A17 Pro, Câmera 12MP, Tela 4.7"" LCD",assets/images/produtos/smartphones/1084-iphone-16-pro-max.webp
+1085,Samsung Galaxy A55,Smartphones,"128GB Rom, 8GB Ram, câmara principal de 50 MP + 12 MP + 5 MP com flash.",assets/images/produtos/smartphones/1085-samsung-galaxy-a55.webp
+1086,iPhone 17 Pro Max,Smartphones,"5G 256GB, tela retina XDR expansivas de 6.9 ​polegadas, com bordas ultrafinas.",assets/images/produtos/smartphones/1086-iphone-17-pro-max.webp
+1087,"iPad 11""",Smartphones,"128GB Wi-Fi, Chip A14 Bionic, Tela Retina",assets/images/produtos/smartphones/1087-ipad-11.webp
+1088,"iPad Pro 13"" M4",Smartphones,"256GB, Chip M4, Tela Liquid Retina XDR",assets/images/produtos/smartphones/1088-ipad-pro-13-m4.webp
+1089,Huawei P60 Pro,Smartphones,"512GB, Snapdragon 8 Gen 2, Câmera 48MP, Tela 6.3""",assets/images/produtos/smartphones/1089-huawei-p60-pro.webp
+1090,Redmi A4,Smartphones,"128GB de Rom, 4GB Ram, tela 6.88 polegadas com taxa de atualização de 120 Hz.",assets/images/produtos/smartphones/1090-redmi-a4.webp
+1091,Redmi Note 14 Pro Plus,Smartphones,"5G 256GB Rom, 8GB Ram Dual SIM, tela AMOLED de 120Hz.",assets/images/produtos/smartphones/1091-redmi-note-14-pro-plus.webp
+1092,Xiaomi Tv 55 A Smart 2025 L55MA,TVs,"Desfrute de uma experiência visual incomparável com um design inovador sem moldura, com Com resolução 4K HDR.",assets/images/produtos/tvs/1092-xiaomi-tv-55-a-smart-2025-l55ma.webp
+1093,Xiaomi Tv 55 A Pro QLED 2026 L55MB,TVs,"Efeito de imersão com tecnologia QLED, baseada em pontos quânticos, proporciona cores extremamente brilhantes.",assets/images/produtos/tvs/1093-xiaomi-tv-55-a-pro-qled-2026-l55mb.webp
+1094,Samsung 43 Smart Tv UA43DU7000EG,TVs,"Resolução 3840 x 2160, brilho detecção de brilho, contraste mega contraste, potência de Som (RMS) 20 W.",assets/images/produtos/tvs/1094-samsung-43-smart-tv-ua43du7000eg.webp
+1095,MONITOR PRO 322PE,TVs,"Monitor IPS FHD de 21.45"" polegadas. Com design elegante e sem bordas em três lados, perfeito para qualquer mesa, com tela nítida e fluida que facilita a conclusão de projetos diários.",assets/images/produtos/tvs/1095-monitor-pro-322pe.webp
+1096,MONITOR 524SW,TVs,"Monitor FHD 23.8"" polegadas permite maior flexibilidade em termos de entretenimento, graças ao seu design elegante, fino e leve, às cores vivas, a uma relação de contraste profunda.",assets/images/produtos/tvs/1096-monitor-524sw.webp
+1097,MONITOR KTC H32S17,TVs,"Desbloqueie uma experiência de jogo incomparável com o monitor gaming, com painel HVA de última geração que minimiza o tempo de resposta, taxa de atualização de 180 Hz.",assets/images/produtos/tvs/1097-monitor-ktc-h32s17.webp
+1098,MONITOR 34W V180,TVs,"Monitor de mesa para jogos WootVision 34W V180 de 34"" UWQHD (3440x1440) 180Hz 1ms VA FreeSync Curvo 1500R. Mergulhe no mundo dos jogos rápidos e das cenas de filmes repletas de ação.",assets/images/produtos/tvs/1098-monitor-34w-v180.webp
+1099,Hisense 85 Smart 4k A6N,TVs,"Desfrute de imagens impressionantes com a série A6N, que oferece movimentos nítidos e fluidos, sem trepidação ou borrões.",assets/images/produtos/tvs/1099-hisense-85-smart-4k-a6n.webp
+1100,Hisense 75 Smart 4k A6N,TVs,"Desfrute de imagens impressionantes com a série A6N, que oferece movimentos nítidos e fluidos, sem trepidação ou borrões.",assets/images/produtos/tvs/1100-hisense-75-smart-4k-a6n.webp
+1101,Hisense 65 Smart 4k A6N,TVs,"Desfrute de imagens impressionantes com a série A6N, que oferece movimentos nítidos e fluidos, sem trepidação ou borrões.",assets/images/produtos/tvs/1101-hisense-65-smart-4k-a6n.webp
+1102,Hisense 55 Smart 4k A6N,TVs,"Desfrute de imagens impressionantes com a série A6N, que oferece movimentos nítidos e fluidos, sem trepidação ou borrões.",assets/images/produtos/tvs/1102-hisense-55-smart-4k-a6n.webp
+1103,Samsung 43 Smart FUll HD 43T5300T,TVs,"Tela LED com resolução Full HD de 43"" Polegadas. Frequência nativa 60Hz responsáveis pela fluidez do vídeo.",assets/images/produtos/tvs/1103-samsung-43-smart-full-hd-43t5300t.webp
+1104,Acer X1329,Projectores,"Projetor para todas as necessidades tecnologicas, com iluminação Philips UHP de 203 Watts com resolução WXGA e Brilho 4.800 ANSI lumens.",assets/images/produtos/projectores/1104-acer-x1329.webp
+1105,Acer X1128,Projectores,"Melhor custo-benefício, sendo ideal para uso diário, no trabalho ou em casa. Tornando suas apresentações mais emocionante com alto contraste.",assets/images/produtos/projectores/1105-acer-x1128.webp
+1106,PHILLIPS NPX130,Projectores,Eleve sua experiência de entretenimento com design minimalista e recursos essenciais. O NeoPix 130 Smart se integra perfeitamente a qualquer decoração.,assets/images/produtos/projectores/1106-phillips-npx130.webp
+1107,BORREGO T6,Projectores,O projetor possui Miracast para exibição sem fio em dispositivos móveis e iluminação LED aprimorada que oferece 85% mais brilho (3500 lúmens).,assets/images/produtos/projectores/1107-borrego-t6.webp
+1108,OPTOMA X400,Projectores,"Projete apresentações brilhantes e vibrantes sem esforço, a qualquer hora do dia. Projetado para salas de reunião e salas de aula, o X400 oferece cores incríveis, longa vida útil da lâmpada.",assets/images/produtos/projectores/1108-optoma-x400.webp
+1109,Philips NeoPix 230,Projectores,"Projetor Smart Home Theater, Diversas Opções de Correção de Imagem, Full HD 1080p, LuminOS, Aplicativos Pré-instalados, Sistema de Áudio Integrado, Luminária de Cabeceira.",assets/images/produtos/projectores/1109-philips-neopix-230.webp
+1110,Epson E20,Projectores,"Projeções incríveis em sala de aula com a avançada tecnologia 3LCD, esse projetor ultrabrilhante de 3.400 lumens entrega imagens vibrantes e realistas com resolução nativa XGA.",assets/images/produtos/projectores/1110-epson-e20.webp
+1111,EPSON EB X-49,Projectores,"Projetor que combina tecnologia 3LCD, brilho de 3600 ANSI Lumens, e resolução XGA para apresentações de alta qualidade. Compacto e versátil, é ideal para ambientes corporativos e educacionais.",assets/images/produtos/projectores/1111-epson-eb-x-49.webp
+1112,PlayStation 5,Gaming,Console de nova geração com gráficos 4K e SSD ultra-rápido,assets/images/produtos/gaming/1112-playstation-5.webp
+1113,PlayStation 5 Slim,Gaming,Ideal para jogos em 4K com áudio 3D e experiências imersivas.,assets/images/produtos/gaming/1113-playstation-5-slim.webp
+1114,Xbox Series X,Gaming,Console poderoso com tecnologia de ponta e Game Pass,assets/images/produtos/gaming/1114-xbox-series-x.webp
+1115,Cadeira Gamer RGB,Gaming,Cadeira ergonômica com iluminação RGB e apoio lombar,assets/images/produtos/gaming/1115-cadeira-gamer-rgb.webp
+1116,Mouse Gamer Logitech G Pro,Gaming,Mouse sem fio com sensor 25600 DPI e RGB,assets/images/produtos/gaming/1116-mouse-gamer-logitech-g-pro.webp
+1117,Headset Gamer HyperX Cloud II,Gaming,Headset com som surround 7.1 e microfone destacavel,assets/images/produtos/gaming/1117-headset-gamer-hyperx-cloud-ii.webp
+1118,KIT GAMING 4 EM 1,Gaming,"Teclado, Mouse, Headset & Mousepad RGB",assets/images/produtos/gaming/1118-kit-gaming-4-em-1.webp
+1119,Nintendo Switch OLED,Gaming,"Console híbrido com tela OLED 7"" e controles Joy-Con",assets/images/produtos/gaming/1119-nintendo-switch-oled.webp
+1120,JBL PartyBox Club 120,Áudio,"Som potente JBL Pro, Show de luzes futurista, 12 horas de reprodução, Alça dobrável, Resistente a respingos, Entradas duplas para microfone e guitarra",assets/images/produtos/audio/1120-jbl-partybox-club-120.webp
+1121,JBL PartyBox 320,Áudio,"Som potente JBL Pro, Show de luzes futurista, 12 horas de reprodução, Alça dobrável, Resistente a respingos, Entradas duplas para microfone e guitarra",assets/images/produtos/audio/1121-jbl-partybox-320.webp
+1122,JBL PartyBox 520,Áudio,"Som potente JBL Pro, Show de luzes futurista, 12 horas de reprodução, Alça dobrável, Resistente a respingos, Entradas duplas para microfone e guitarra",assets/images/produtos/audio/1122-jbl-partybox-520.webp
+1123,JBL PartyBox 710,Áudio,"Som potente JBL Pro, Show de luzes futurista, 12 horas de reprodução, Alça dobrável, Resistente a respingos, Entradas duplas para microfone e guitarra",assets/images/produtos/audio/1123-jbl-partybox-710.webp
+1124,JBL PartyBox Ultimate,Áudio,"Som potente JBL Pro, Show de luzes futurista, 12 horas de reprodução, Alça dobrável, Resistente a respingos, Entradas duplas para microfone e guitarra",assets/images/produtos/audio/1124-jbl-partybox-ultimate.webp
+1125,Harman Kardon Bluetooth Onyx Studio 8,Áudio,Desepenho e incomparável engenharia acústica da Harman Kardon oferece um som rico que preenche qualquer ambiente,assets/images/produtos/audio/1125-harman-kardon-bluetooth-onyx-studio-8.webp
+1126,Harman Kardon Go + Play 3,Áudio,Acabamento em tecido e a alça de aço inoxidável complementam a decoração da sua casa e adicionam estilo onde quer que você esteja.,assets/images/produtos/audio/1126-harman-kardon-go-play-3.webp
+1127,JBL BoomBox 3,Áudio,"Preencha o ambiente com um som JBL Original Pro Sound potente com graves profundos e potentes.  Bluetooth, À Prova D'água e Poeira",assets/images/produtos/audio/1127-jbl-boombox-3.webp
+1128,JBL BoomBox 4,Áudio,"Som portátil à prova de água mais potente, até 34 horas de reprodução com som profissional incrível com graves mais profundos e detalhes mais nítidos, graças aos woofers, tweeters, radiadores passivos e ao AI Sound Boost que ajusta o áudio em tempo real",assets/images/produtos/audio/1128-jbl-boombox-4.webp
+1129,JBL Flip 7,Áudio,"Porque a música não tem limites, e nós também não. Seja numa festa na praia, relaxando no quintal de casa ou criando o clima perfeito para uma noite aconchegante, o Flip 7 foi projetado para aprimorar qualquer experiência, onde quer que a vida nos leve.",assets/images/produtos/audio/1129-jbl-flip-7.webp
+1130,JBL Flip 6,Áudio,"Oferece som poderoso com clareza excepcional graças ao seu sistema de alto-falantes bidirecional que consiste em um driver otimizado em formato de pista de corrida, tweeter separado e radiadores de graves de bombeamento duplo.",assets/images/produtos/audio/1130-jbl-flip-6.webp
+1131,JBL Charge 6,Áudio,"Sua aventura sonora não precisa ter hora para acabar. A JBL Charge 6 oferece até 28 horas de reprodução, combinando as 24 horas de bateria interna com um Playtime Boost de mais 4 horas, para que a música acompanhe seu ritmo.",assets/images/produtos/audio/1131-jbl-charge-6.webp
+1132,JBL SoundBar 2.1 Deep Bass,Áudio,"Coloque um som envolvente em sua sala de estar. A soundbar JBL Bar 2.1 Deep Bass produz uma sonoridade de cinema, que transformará a sua sala de estar.",assets/images/produtos/audio/1132-jbl-soundbar-2-1-deep-bass.webp
+1133,JBL SoundBar 800,Áudio,"Transforme suas noites de cinema em momentos inesquecíveis e deixe sua música te levar a novas alturas com 720 W de potência total e graves impactantes do subwoofer de 10""",assets/images/produtos/audio/1133-jbl-soundbar-800.webp
+1134,Sound Bar Samsung HW-Q600A 3.1,Áudio,"Eexperiência completa de entretenimento de áudio com 3 canais, 1 subwoofer e 2 canais direcionados para cima. Audio perfeitamente sincronizado e totalmente imersivo.",assets/images/produtos/audio/1134-sound-bar-samsung-hw-q600a-3-1.webp
+1135,Sound bar Samsung T450 2.1,Áudio,"Sistema 2.1 canais com subwoofer sem fio para graves impactantes. Design compacto com suporte de parede, expansão de som com modos otimizados.",assets/images/produtos/audio/1135-sound-bar-samsung-t450-2-1.webp
+1136,GoPro Hero 12 Black,Câmaras,Câmera de ação 5.3K com estabilização HyperSmooth,assets/images/produtos/cameras/1136-gopro-hero-12-black.webp
+1137,Dji Mini 3 Pro,Câmaras,"Compacto com câmera 4K e 38min de voo, sensor de obstáculos, retorno automático.",assets/images/produtos/cameras/1137-dji-mini-3-pro.webp
+1138,FPV Racing,Câmaras,"Drone de corrida com óculos FPV, construção robusta em liga de alumínio e placas de carbono de alta qualidade.",assets/images/produtos/cameras/1138-fpv-racing.webp
+1139,Dji Air 2S,Câmaras,"Drone com câmera 5.4K, sensor 1"", voo 31min com poderosas funções.",assets/images/produtos/cameras/1139-dji-air-2s.webp
+1140,Dji Mini 4 Pro Fly More Combo,Câmaras,Drone com câmera mais avançada.,assets/images/produtos/cameras/1140-dji-mini-4-pro-fly-more-combo.webp
+1141,Canon EOS R6,Câmaras,Câmera mirrorless full-frame de alta performance com 20MP,assets/images/produtos/cameras/1141-canon-eos-r6.webp
+1142,Sony A7 IV,Câmaras,Câmera híbrida para foto e vídeo profissional 33MP,assets/images/produtos/cameras/1142-sony-a7-iv.webp
+1143,Nikon Z6 III,Câmaras,Câmera mirrorless 24.5MP com gravação 6K RAW,assets/images/produtos/cameras/1143-nikon-z6-iii.webp
+1144,Fujifilm X100V,Câmaras,Câmera compacta com lente fixa 23mm e sensor APS-C,assets/images/produtos/cameras/1144-fujifilm-x100v.webp
+1145,Panasonic Lumix S1H,Câmaras,Câmera mirrorless full-frame com gravação 6K,assets/images/produtos/cameras/1145-panasonic-lumix-s1h.webp
+1146,DJI Osmo Pocket 3,Câmaras,Câmera de gimbal 4K com estabilização,assets/images/produtos/cameras/1146-dji-osmo-pocket-3.webp
+1147,Insta360 X4,Câmaras,Câmera 360° com gravação 8K,assets/images/produtos/cameras/1147-insta360-x4.webp
+1148,MOUSE SEM FIO,Acessórios,"Mouse sem fio com recptor USB, compativel com Windows, macOS ou Android.",assets/images/produtos/acessorios/1148-mouse-sem-fio.webp
+1149,TECLADO SEM FIO,Acessórios,Teclado sem fio Bloutooth com bateria interna.,assets/images/produtos/acessorios/1149-teclado-sem-fio.webp
+1150,TECLADO COM FIO PT,Acessórios,Teclado Portugues USB.,assets/images/produtos/acessorios/1150-teclado-com-fio-pt.webp
+1151,CABO HDMI 5M,Acessórios,Cabo HDMI de alta velocidade.,assets/images/produtos/acessorios/1151-cabo-hdmi-5m.webp
+1152,SEAGATE EXPANSION 1TB,Acessórios,"HD Externo portátil, USB 3.0, Design compacto, Software de backup incluído. Ideal para backup e transporte de dados.",assets/images/produtos/acessorios/1152-seagate-expansion-1tb.webp
+1153,SEAGATE EXPANSION 4TB,Acessórios,"HD Externo portátil, USB 3.0, Design compacto, Software de backup incluído. Ideal para backup e transporte de dados.",assets/images/produtos/acessorios/1152-seagate-expansion-1tb.webp
+1154,TOSHIBA CANVIO BASICS 1TB,Acessórios,"HD Externo portátil, USB 3.0, Design compacto, Software de backup incluído. Ideal para backup e transporte de dados.",assets/images/produtos/acessorios/1154-toshiba-canvio-basics-1tb.webp
+1155,TOSHIBA CANVIO BASICS 2TB,Acessórios,"HD Externo portátil, USB 3.0, Design compacto, Software de backup incluído. Ideal para backup e transporte de dados.",assets/images/produtos/acessorios/1154-toshiba-canvio-basics-1tb.webp
+1156,WD MY PASSPORT 1TB,Acessórios,"HD Externo robusto, USB 3.2, Velocidade até 2.000 MB/s, Resistente à água e poeira. Para profissionais exigentes.",assets/images/produtos/acessorios/1156-wd-my-passport-1tb.webp
+1157,WD MY PASSPORT 2TB,Acessórios,"HD Externo robusto, USB 3.2, Velocidade até 2.000 MB/s, Resistente à água e poeira. Para profissionais exigentes.",assets/images/produtos/acessorios/1156-wd-my-passport-1tb.webp
+1158,SANDISK EXTREME PRO 1TB,Acessórios,"SSD Externo robusto, USB 3.2, Velocidade até 2.000 MB/s, Resistente à água e poeira.",assets/images/produtos/acessorios/1158-sandisk-extreme-pro-1tb.webp
+1159,SANDISK EXTREME PRO 2TB,Acessórios,"SSD Externo robusto, USB 3.2, Velocidade até 2.000 MB/s, Resistente à água e poeira.",assets/images/produtos/acessorios/1158-sandisk-extreme-pro-1tb.webp
+1160,Lexar NS100 2TB SSD,Acessórios,"Disco SSD NS100 é resistente a choques e vibrações sem partes móveis, tornando-o mais frio, silencioso e confiável do que um disco rígido tradicional.",assets/images/produtos/acessorios/1160-lexar-ns100-2tb-ssd.webp
+1161,Lexar NS100 1TB SSD,Acessórios,"Disco SSD NS100 é resistente a choques e vibrações sem partes móveis, tornando-o mais frio, silencioso e confiável do que um disco rígido tradicional.",assets/images/produtos/acessorios/1161-lexar-ns100-1tb-ssd.webp
+1162,Lexar NS100 512GB SSD,Acessórios,"Disco SSD resistente a choques e vibrações sem partes móveis, tornando-o mais frio, silencioso e confiável do que um disco rígido tradicional.",assets/images/produtos/acessorios/1162-lexar-ns100-512gb-ssd.webp
+1163,Lexar NM620 256GB,Acessórios,"SSD M2 projetado para desempenho elevado em desktops e portáteis modernos, com velocidades de leitura sequencial 3500 MB/s, ideal para multitarefa e boot rápido.",assets/images/produtos/acessorios/1163-lexar-nm620-256gb.webp
+1164,Lexar NM620 512GB,Acessórios,"SSD M2 projetado para desempenho elevado em desktops e portáteis modernos, com velocidades de leitura sequencial 3500 MB/s, ideal para multitarefa e boot rápido.",assets/images/produtos/acessorios/1164-lexar-nm620-512gb.webp
+1165,Lexar NM620 1TB,Acessórios,"SSD M2 projetado para desempenho elevado em desktops e portáteis modernos, com velocidades de leitura sequencial 3500 MB/s, ideal para multitarefa e boot rápido.",assets/images/produtos/acessorios/1165-lexar-nm620-1tb.webp
+1166,Lexar NM620 2TB,Acessórios,"SSD M2 projetado para desempenho elevado em desktops e portáteis modernos, com velocidades de leitura sequencial 3500 MB/s, ideal para multitarefa e boot rápido.",assets/images/produtos/acessorios/1166-lexar-nm620-2tb.webp
+1167,Memória RAM Crucial 16GB,Acessórios,"Memória RAM Crucial 3200 MHz SODIMM para laptop, projetado para proporcionar desempenho fluido e responsivo. Este módulo de memória possui latência CL22.",assets/images/produtos/acessorios/1167-memoria-ram-crucial-16gb.webp
+1168,WEBCAM LOGITECH C920 HD,Acessórios,Full HD e autofoco com imagens nítidas.,assets/images/produtos/acessorios/1168-webcam-logitech-c920-hd.webp
+1169,HUB USB 3.0,Acessórios,"Hub USB com 4 portas, USB 3.0.",assets/images/produtos/acessorios/1169-hub-usb-3-0.webp
+1170,CARREGADOR PORTATIL,Acessórios,Power Bank 10000mAh USB-C.,assets/images/produtos/acessorios/1170-carregador-portatil.webp
+1171,Teclado Mecânico Corsair K95,Acessórios,Teclado mecânico - Switches Cherry MX/RGB,assets/images/produtos/acessorios/1171-teclado-mecanico-corsair-k95.webp
+1172,LENOVO LOQ 15IAX9,Promoções,"Intel Core i5-12450HX, 8GB RAM, 512GB SSD, Tela 15.6"", Nvidia RTX 3050 6GB",assets/images/produtos/promocoes/1172-lenovo-loq-15iax9.webp
+1173,Acer Extensa 15,Promoções,"Intel Core i3-1215U, 8GB RAM, 512GB SSD, Tela 15.6"", Win 11",assets/images/produtos/promocoes/1173-acer-extensa-15.webp
+1174,HP Smart Tank 581,Promoções,"Desfrute da confiabilidade diária com a impressora multifuncional HP Smart Tank 581, que oferece a qualidade e economia.",assets/images/produtos/impressoras/1054-hp-smart-tank-581-wireless-all-in-one.webp
+1175,HP Color Laser M179fnw,Promoções,"Impressora a laser colorida 4 em 1 versátil e compacta, oferece impressão, digitalização, cópia e fax.",assets/images/produtos/promocoes/1175-hp-color-laser-m179fnw.webp
+1176,DELL PRO 14 PLUS,Laptops,"Equipamento para produtividade, trabalho e estudo. Consulte as configurações disponíveis.",assets/images/produtos/laptops/1176-dell-pro-14-plus.webp
+1177,HP OMNIBOOK X FLIP 16,Laptops,"Equipamento para produtividade, trabalho e estudo. Consulte as configurações disponíveis.",assets/images/produtos/laptops/1177-hp-omnibook-x-flip-16.webp

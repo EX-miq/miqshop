@@ -1,0 +1,15 @@
+{
+  "versao_base": "65e2fae",
+  "produtos": 178,
+  "imagens": 206,
+  "imagens_por_tipo": {
+    "banner": 5,
+    "identidade": 2,
+    "marca": 8,
+    "parceiro": 17,
+    "produto": 172,
+    "seo": 2
+  },
+  "estrutura_preservada": true,
+  "publicado": false
+}

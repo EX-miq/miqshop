@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /__manus__/
+Disallow: /__system__/
+
+Sitemap: https://www.miqshop.com/sitemap.xml
